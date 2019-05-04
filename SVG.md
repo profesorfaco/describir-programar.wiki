@@ -1,0 +1,1 @@
+SVG es un dialecto de marcado XML W3C para la generación de gráficos
