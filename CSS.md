@@ -41,9 +41,9 @@ En este caso, el selector es `h1` y la declaración es todo lo contenido entre p
 
 <p>¡Y podemos seguir agregando posibilidades!</p> 
 
-<p>Una regla CSS puede apuntar a cualquier elemento que tenga una clase (class) determinada. Así podemos afectar a un <code>&lt;p <span>class=&quot;alumna&quot;</span>&gt;párrafo&lt;/p&gt;</code>, una <code>&lt;div <span>class=&quot;alumna&quot;</span>&gt;división&lt;/div&gt;</code> o cualquier otro elemento:</p>
+<p>Una regla CSS puede apuntar a cualquier elemento que tenga una clase (class) determinada. Así podemos afectar a un <code>&lt;p <span>class=&quot;estudiante&quot;</span>&gt;párrafo&lt;/p&gt;</code>, una <code>&lt;div <span>class=&quot;estudiante&quot;</span>&gt;división&lt;/div&gt;</code> o cualquier otro elemento:</p>
 
-<pre><code><span>.</span>alumna{
+<pre><code><span>.</span>estudiante{
   border:5px solid rgba(255,255,255,1);
 }
 </code></pre>
