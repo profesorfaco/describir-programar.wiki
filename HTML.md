@@ -1,3 +1,7 @@
+[&larr; README.md](https://github.com/profesorfaco/describir-programar#describir-y-programar)
+
+- - - - - - - - -
+
 <p>HTML es Lenguaje de Marcado para Hipertextos (HyperText Markup Language). <strong>Su bloque constructivo más básico es el elemento</strong>. Cada elemento de HTML se escribe, generalmente, entre etiquetas:</p>
 
 <pre><code>&lt;etiqueta&gt;<span>contenido</span>&lt;/etiqueta&gt;</code></pre>
