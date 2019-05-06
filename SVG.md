@@ -2,7 +2,7 @@
 
 - - - - - - - - -
 
-#### Se recomienda revisar:
+### Se recomienda revisar:
 
 - [Introducción de SVG](http://gcoch.github.io/D3-tutorial/intro-svg.html)
 - [Referencia de Elementos SVG](https://developer.mozilla.org/es/docs/Web/SVG/Element#Elementos_SVG)
