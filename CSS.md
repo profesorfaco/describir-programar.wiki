@@ -2,6 +2,16 @@
 
 - - - - - - - - -
 
+#### Se recomienda revisar:
+
+- [Guía Breve de CSS](https://www.w3c.es/Divulgacion/GuiasBreves/HojasEstilo)
+
+- [Guía de desarrollo en CSS](https://developer.mozilla.org/es/docs/Web/Guide/CSS)
+
+- [CSS3 Quick Referencia Guide](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/d7fb67af-5180-463d-b58a-bfd4a220d5d0/css3-cheat-sheet.pdf)
+
+- - - - - - - - -
+
 <p>CSS es Hojas de Estilo en Cascada (Cascading Style Sheets), un lenguaje utilizado para describir la presentación de documentos HTML. <strong>Su bloque constructivo más básico es la regla CSS</strong>. Cada regla CSS se escribe así:</p>
 
 <pre><code>selector{propiedad:valor;}</code></pre>
@@ -84,12 +94,3 @@ body{
 
 <pre><code>&lt;p <span>style=&quot;color:red;&quot;</span>&gt;esto es un párrafo&lt;/p&gt;</code></pre>
 
-- - - - - 
-
-#### Para más información, se recomienda consultar:
-
-- [Guía Breve de CSS](https://www.w3c.es/Divulgacion/GuiasBreves/HojasEstilo)
-
-- [Guía de desarrollo en CSS](https://developer.mozilla.org/es/docs/Web/Guide/CSS)
-
-- [CSS3 Quick Referencia Guide](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/d7fb67af-5180-463d-b58a-bfd4a220d5d0/css3-cheat-sheet.pdf)
