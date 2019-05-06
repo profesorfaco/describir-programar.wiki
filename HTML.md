@@ -2,7 +2,7 @@
 
 - - - - - - - - -
 
-#### Revisar:
+### Se recomienda revisar:
 
 - [Introducción a HTML](https://developer.mozilla.org/es/docs/Learn/HTML/Introduccion_a_HTML)
 
