@@ -84,11 +84,6 @@ body{
 
 <pre><code>&lt;p <span>style=&quot;color:red;&quot;</span>&gt;esto es un párrafo&lt;/p&gt;</code></pre>
 
-<figure>
-<img src="http://mujeresymas.cl/wp-content/uploads/2015/07/Qu%C3%A9-me-pongo-800x500_c.png">
-<figcaption>En analogía y síntesis, CSS es una hoja de instrucciones que se pega en la puerta del closet del HTML, hoja que le indica qué debe ponerse.</figcaption>
-</figure>
-
 - - - - - 
 
 #### Para más información, se recomienda consultar:
