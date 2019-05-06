@@ -1,5 +1,17 @@
 [&larr; README.md](https://github.com/profesorfaco/describir-programar#describir-y-programar)
 
+- - - - - - -
+
+#### Se recomienda revisar:
+
+- [Fundamentos de JavaScript](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
+
+- [JavaScript for Beginner](http://xahlee.info/js/js_basics_index.html)
+
+- [JavaScript para Gatos](https://jsparagatos.com/)
+
+- [JavaScript Tutorial](https://www.w3schools.com/js/)
+
 - - - - - - - - -
 
 <p>Javascript es un lenguaje de programación que, originalmente, se ejecuta del <a href="https://es.wikipedia.org/wiki/Lado_del_cliente">lado del cliente</a> para crear interactividad dinámica en páginas web. 
@@ -31,15 +43,3 @@ Y en el segundo caso:
 ```
 
 Una vez incluido en la página web, con este lenguaje, redactado con la "ortografía" y "gramática" correspondientes, podemos crear programas que serán ejecutados en el navegador en el que se visualice la página.
-
-- - - - - - -
-
-#### Para más información, se recomienda consultar:
-
-- [Fundamentos de JavaScript](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
-
-- [JavaScript for Beginner](http://xahlee.info/js/js_basics_index.html)
-
-- [JavaScript para Gatos](https://jsparagatos.com/)
-
-- [JavaScript Tutorial](https://www.w3schools.com/js/)
