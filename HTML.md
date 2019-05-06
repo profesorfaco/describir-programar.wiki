@@ -2,6 +2,18 @@
 
 - - - - - - - - -
 
+#### Revisar:
+
+- [Introducción a HTML](https://developer.mozilla.org/es/docs/Learn/HTML/Introduccion_a_HTML)
+
+- [HTML Tutorial | w3schools.com](https://www.w3schools.com/html/default.asp)
+
+- [Element Index | HTML5 Doctor](http://html5doctor.com/element-index/)
+
+- [HTML5 Cheat Sheet](https://websitesetup.org/HTML5-cheat-sheet.pdf)
+
+- - - - - - - - -
+
 <p>HTML es Lenguaje de Marcado para Hipertextos (HyperText Markup Language). <strong>Su bloque constructivo más básico es el elemento</strong>. Cada elemento de HTML se escribe, generalmente, entre etiquetas:</p>
 
 <pre><code>&lt;etiqueta&gt;<span>contenido</span>&lt;/etiqueta&gt;</code></pre>
@@ -47,13 +59,3 @@
 </figure>
 
 - - - - - 
-
-#### Para más información, se recomienda consultar:
-
-- [Introducción a HTML](https://developer.mozilla.org/es/docs/Learn/HTML/Introduccion_a_HTML)
-
-- [HTML Tutorial | w3schools.com](https://www.w3schools.com/html/default.asp)
-
-- [Element Index | HTML5 Doctor](http://html5doctor.com/element-index/)
-
-- [HTML5 Cheat Sheet](https://websitesetup.org/HTML5-cheat-sheet.pdf)
