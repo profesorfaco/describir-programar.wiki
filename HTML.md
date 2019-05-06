@@ -6,7 +6,7 @@
 
 <pre><code>&lt;etiqueta&gt;<span>contenido</span>&lt;/etiqueta&gt;</code></pre>
 
-<p>Así, <strong>cada elementos HTML es un "sandwich"</strong>, con las etiquetas como rebanadas de pan, y el contido como relleno. Con estos "sadwiches" definimos qué se ve en una página web. Por ejemplo:</p>
+<p>Así, <strong>cada elemento HTML es como un "sandwich"</strong>, con las etiquetas como rebanadas de pan, y el contenido como relleno. Con estos "sadwiches" definimos qué se ve en una página web. Por ejemplo:</p>
 
 <pre><code>&lt;p&gt;<span>esto es un párrafo</span>&lt;/p&gt;</code></pre>
 
